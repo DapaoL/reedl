@@ -1,0 +1,89 @@
+﻿.nav-link {
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: color 200ms ease, background-color 200ms ease;
+}
+
+.nav-link:hover {
+  color: #2563eb;
+}
+
+.nav-link:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 4px;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 700ms ease, transform 700ms ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.project-card {
+  cursor: pointer;
+  overflow: hidden;
+  border: 1px solid #e4e4e7;
+  border-radius: 2rem;
+  background: rgba(255, 255, 255, 0.86);
+  box-shadow: 0 16px 60px rgba(9, 9, 11, 0.08);
+  transition: transform 260ms ease, border-color 260ms ease, box-shadow 260ms ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  border-color: #2563eb;
+  box-shadow: 0 24px 80px rgba(37, 99, 235, 0.16);
+}
+
+.card-visual {
+  min-height: 220px;
+  background-image: radial-gradient(circle at 20% 20%, rgba(255,255,255,0.65), transparent 24%), linear-gradient(135deg, var(--tw-gradient-stops));
+}
+
+.skill-card {
+  border: 1px solid #e4e4e7;
+  border-radius: 1.5rem;
+  background: #ffffff;
+  padding: 1.25rem;
+  transition: border-color 220ms ease, background-color 220ms ease;
+}
+
+.skill-card:hover {
+  border-color: #2563eb;
+  background: #f8fbff;
+}
+
+.skill-card h3 {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #09090b;
+}
+
+.skill-card p {
+  margin-top: 0.5rem;
+  line-height: 1.75;
+  color: #3f3f46;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
